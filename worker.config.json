@@ -1,0 +1,40 @@
+{
+  "urls": {
+    "default": "http://192.168.1.11:5600/stage-view/text"
+  },
+  "timing": {
+    "navTimeout": 5000,
+    "intervalMs": 500
+  },
+  "playwright": {
+    "primary": "chromium",
+    "fallback": "firefox",
+    "autoInstall": true,
+    "headless": true,
+    "args": []
+  },
+  "selectors": [
+    {
+      "selector": ".bible_slide",
+      "outputFilePath": "C:\\Read Holyrics\\bibleSlide.txt"
+    },
+    {
+      "selector": ".header",
+      "outputFilePath": "C:\\Read Holyrics\\bibleTitle.txt"
+    },
+    {
+      "selector": ".music_slide",
+      "outputFilePath": "C:\\Read Holyrics\\musicSlide.txt"
+    },
+    {
+      "selector": ".header",
+      "outputFilePath": "C:\\Read Holyrics\\musicTitle.txt"
+    },
+    {
+      "selector": "",
+      "outputFilePath": "C:\\Read Holyrics\\visible.txt"
+    }
+  ],
+  "logRetentionDays": 30,
+  "logLevel": "info"
+}

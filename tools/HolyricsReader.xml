@@ -1,0 +1,20 @@
+<service>
+  <id>HolyricsReader</id>
+  <name>Holyrics Reader</name>
+  <description>Holyrics Reader Service</description>
+
+  <executable>node.exe</executable>
+  <arguments>worker.js</arguments>
+  <workingdirectory>C:\\Read Holyrics\\Samuel</workingdirectory>
+
+  <logpath>logs</logpath>
+  <log mode="roll-by-size">
+    <sizeThreshold>1048576</sizeThreshold>
+    <keepFiles>10</keepFiles>
+  </log>
+
+  <restartOnCrash>true</restartOnCrash>
+  <stopTimeout>5000</stopTimeout>
+
+  <env name="NODE_ENV" value="production" />
+</service>
